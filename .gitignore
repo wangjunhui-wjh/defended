@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE / editor
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Large local assets (do not commit)
+data/
+models/
+models_sd15/
+models_sd2/
+
+# Experiment outputs (regenerable)
+results/
+
+# Thesis materials / private documents
+毕业论文/
+
+# Model binaries
+*.ckpt
+*.safetensors
+*.bin
